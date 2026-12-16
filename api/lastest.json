@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-15",
-  "prev_date": "2026-12-14",
+  "date": "2026-12-16",
+  "prev_date": "2026-12-15",
   "types": [
     {
       "type": "all",
       "url": "api/lastest/all.json",
       "category_count": 19,
-      "book_count": 352
+      "book_count": 372
     },
     {
       "type": "西方奇幻",
@@ -46,7 +46,7 @@
     {
       "type": "战神赘婿",
       "url": "api/lastest/%E6%88%98%E7%A5%9E%E8%B5%98%E5%A9%BF.json",
-      "book_count": 12
+      "book_count": 13
     },
     {
       "type": "都市种田",
@@ -61,7 +61,7 @@
     {
       "type": "历史脑洞",
       "url": "api/lastest/%E5%8E%86%E5%8F%B2%E8%84%91%E6%B4%9E.json",
-      "book_count": 0
+      "book_count": 20
     },
     {
       "type": "悬疑脑洞",
@@ -96,7 +96,7 @@
     {
       "type": "动漫衍生",
       "url": "api/lastest/%E5%8A%A8%E6%BC%AB%E8%A1%8D%E7%94%9F.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "男频衍生",
